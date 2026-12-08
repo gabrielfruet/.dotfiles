@@ -37,7 +37,9 @@ pass.
 
 Load `pr-workflow` before any PR work: opening, pushing to, updating,
 reviewing, or answering comments on a PR. Load it before `gh pr create`, not
-after the PR is open.
+after the PR is open. It replaces `lightly-exp:write-pr-description`,
+`lightly-exp:michal-draft-pr` and `lightly-exp:michal-reply-pr-comments`; don't
+load those.
 
 # Questions
 
