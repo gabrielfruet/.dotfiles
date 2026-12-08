@@ -216,7 +216,17 @@
   },
   "enabledPlugins": {
     "clangd-lsp@claude-plugins-official": true,
-    "mattpocock-skills@claude-plugins-official": true
+    "lightly-eng@ai-skills": true,
+    "lightly-exp@ai-skills": true
+  },
+  "extraKnownMarketplaces": {
+    "ai-skills": {
+      "source": {
+        "source": "github",
+        "repo": "lightly-ai/ai-skills"
+      },
+      "autoUpdate": true
+    }
   },
   "outputStyle": "Learning",
   "modelSettings": {
