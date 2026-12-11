@@ -37,6 +37,10 @@ empty template.
 - Length tracks diff size. A one-file config change gets a paragraph and a
   testing line; a new subsystem earns the full shape.
 - Altitude over completeness. A reviewer reads the summary, not every bullet.
+- Read top to bottom: the why first, then key points as bullets. Never repeat a
+  fact, and never list files the reviewer finds in the diff.
+- In a stack, only the first PR names the stack. Later PRs say what they add,
+  never "the previous PR" or "the next PR" again.
 - The title makes the same claim as the Summary, compressed to one line. Name the
   approach, not the ticket ID. If the approach shifts, title and summary shift together.
 - Nothing internal in the title, the body or any commit message: customer and

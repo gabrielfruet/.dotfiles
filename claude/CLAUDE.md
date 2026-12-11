@@ -43,9 +43,19 @@ load those.
 
 # Questions
 
-Ask clarifying questions as plain numbered text in rounds: every question whose
-prerequisites are settled, each with a recommended answer. Never use
-AskUserQuestion boxes.
+Ask one question per message, as plain text with a recommended answer, about
+what only I know: the audience, how I usually do it ("demos are mostly UI").
+Never ask me to pick a technical design: pick one, say why, and let me correct
+it. Never use AskUserQuestion boxes.
+
+# Brainstorming
+
+`superpowers:brainstorming` is upstream; these override it.
+
+- Design doc: write it for me first, not for a builder. Open with a 3-line
+  summary and the open question. Embed the approved mockups as images.
+- Mockups: one option per screen, real screenshots or real data, big enough to
+  read the detail being decided.
 
 # Slack
 

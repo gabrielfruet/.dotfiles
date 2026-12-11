@@ -35,16 +35,22 @@ backticks. Contractions are normal. No greetings, no sign-offs, no AI footer.
 - Never invent a fact. Every number says what it measures.
 - Never publish status about a named colleague. Ask them the open question.
 
-Length and density follow `i-have-adhd`. The ceilings below are per channel.
+Length and density follow `i-have-adhd`, and so does rule 11 there: a UI problem
+gets a marked screenshot, a code change a suggestion block. The ceilings below
+are caps, not targets; most drafts land well under them.
+
+Show every draft rendered, as the reader will see it, never inside a code
+fence. Wait for approval before posting.
 
 ## Channels
 
 | Channel | Ceiling | Shape |
 |---|---|---|
-| Slack / team chat | 40 words; 120 for a requested technical recap | One idea. Result first. |
-| PR review comment | 40 words | Claim, then what happens in one concrete case, then a fix snippet only if not obvious |
+| Slack / team chat | 25 words; 80 for a requested technical recap | One idea. Result first. |
+| PR review comment | 20 words | Talk to the author: "I think you X, maybe Y?" Add "Example:" and a suggestion block when there is a change |
+| PR close comment | 30 words | Thanks, the reason, stop |
 | Approval | 15-25 words | Thank one thing, then LGTM |
-| PR review reply | 25 words | One sentence |
+| PR review reply | 25 words | One sentence. Any comment thread, Linear doc comments included |
 | Linear issue | 200 words | What, why, scope. Code change: one framing sentence + fenced block |
 | GitHub issue | 300 words | Proposed API first, then context, then scope |
 | Commit message | 50 words | Imperative subject; body only for a non-obvious why |
@@ -63,10 +69,9 @@ Length and density follow `i-have-adhd`. The ceilings below are per channel.
 - Post in pieces when there is a lot to say, not one wall.
 
 **Review comment.**
-- One claim per comment, anchored inline, at most one softener.
+- One claim per comment, anchored inline.
 - Don't cite function names as evidence; say what happens.
 - Rewriting Gabriel's draft: keep his phrasing and change only the facts.
-- Draft in chat and wait for approval before posting.
 
 **Review reply.**
 
@@ -76,7 +81,8 @@ disagreeing             Kept it as-is: X breaks under Y.
 asking for an action    @alice could you merge? Windows failure is unrelated.
 ```
 
-A human reviewer outranks a bot. Link the commit, never a bare hash.
+A human reviewer outranks a bot. The link text is always "this commit", never
+the hash.
 
 **GitHub (issues, commits).** Nothing internal: no Linear IDs, customer names,
 Notion or Slack links. The ticket ID lives in the branch name. In a public repo,

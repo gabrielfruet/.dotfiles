@@ -16,7 +16,9 @@ boxes.
    test the real workflow in the GUI first (`run` skill or the browser pane)
    and brainstorm from the bugs you saw. Done: a spec Gabriel approved.
 2. **Propose the stack.** Load `pr-workflow` (`references/scope.md`). Each PR
-   has one purpose and is sized to pass the Fast Track bot (rules below).
+   has one purpose. Size Fast Track PRs to the bot (rules below); *review*
+   PRs have no line budget. Never bend code to fit the budget: no moved
+   tests, no glue assertions, no workarounds. Split differently instead.
    Done: a table with PR, purpose, estimated added lines, route.
 3. **Route each PR.** Mark it *review* when it changes UI, turns behavior into
    something new, or carries high risk to the end user or the code. Mark the
@@ -27,7 +29,9 @@ boxes.
    changes what users see goes to Gabriel the moment it comes up. Build
    everything it does not block; the part it blocks waits for his answer.
 5. **Self-review.** Run `superpowers:requesting-code-review` on each PR and
-   fix with `superpowers:receiving-code-review` until it comes back clean. Run the guardrails locally
+   fix with `superpowers:receiving-code-review` until it comes back clean.
+   Before patching a finding, check whether a library already in use
+   (TanStack Query, Svelte runes) handles it, and use that. Run the guardrails locally
    (below). Done: every PR clean and green on guardrails.
 6. **Report.** One short message: what is ready, the decisions only Gabriel
    can make, nothing else.

@@ -27,6 +27,8 @@ never edit or paraphrase existing ones.
 > delete() returns False anyway, so we could raise NotFoundError there instead of
 > the HTTPException.
 
+> I think you repeated Rules and Recommendation, maybe drop it and add one line under it... example
+
 ## Approval (agent draft Gabriel accepted)
 
 > Thanks for adding a test for each of these. The per-annotation eye carrying the
