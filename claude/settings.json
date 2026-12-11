@@ -80,6 +80,15 @@
             "timeout": 10
           }
         ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -I /Users/gabrielfruet/.dotfiles/claude/hooks/adhd-length.py",
+            "timeout": 10
+          }
+        ]
       }
     ],
     "Notification": [
