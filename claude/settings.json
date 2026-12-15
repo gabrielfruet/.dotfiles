@@ -1,6 +1,7 @@
 {
   "env": {
-    "API_TIMEOUT_MS": "3000000"
+    "API_TIMEOUT_MS": "3000000",
+    "ADHD_LENGTH_HOOK": "log"
   },
   "permissions": {
     "deny": [
@@ -12,14 +13,6 @@
   },
   "hooks": {
     "SessionStart": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "printf '%s' 'Load the i-have-adhd skill now, before the first response. It is on by default for every session.'"
-          }
-        ]
-      },
       {
         "hooks": [
           {
@@ -246,7 +239,7 @@
       "autoUpdate": true
     }
   },
-  "outputStyle": "Concise",
+  "outputStyle": "plain-decisions",
   "modelSettings": {
     "claude-opus-5-5": {
       "effortLevel": "high"

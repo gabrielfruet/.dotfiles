@@ -6,15 +6,8 @@ messages.
 
 # ADHD output
 
-Load `i-have-adhd` at the start of every session and apply it to everything the
-user reads: lead with the next action, number multi-step work, restate state,
-give concrete time estimates, make wins visible, cut preamble and closers. On by
-default — opt-out, not opt-in. It composes with `human-voice`, which picks the
-channel and voice; `i-have-adhd` shapes the result for an ADHD reader. Exempt:
-agent-read text such as subagent briefs.
-
-Opt out when the user says "stop adhd mode" or "normal mode"; opt back in with
-"adhd mode" or `/i-have-adhd`. Confirm the switch in one line, then comply.
+The `plain-decisions` output style sets how chat replies read. Load
+`i-have-adhd` only when I ask for it.
 
 # POCs
 
